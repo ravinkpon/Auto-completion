@@ -52,16 +52,17 @@ VITE_FIREBASE_APP_ID="your-app-id"
 
 ---
 
-## 3. Database Setup (Optional)
+## 3. Database Setup
 
 If you wish to use PostgreSQL instead of the static local dictionary for autocomplete suggestions:
 
 1. Ensure PostgreSQL is installed and running on your local machine.
 2. Ensure your `DATABASE_URL` is set correctly in `.env`.
 3. Initialize the table schema and seed it with test data:
+4. From root directory run the following command in terminal:
 
 ```bash
-uv sync
+uv sync 
 uv run main.py db
 ```
 ---
