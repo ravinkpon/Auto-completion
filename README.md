@@ -100,6 +100,15 @@ npm run app
 4. The editor will pause for 300ms, query the backend securely with your Firebase JWT, and render the remainder of the word (`lo`) as ghost text.
 5. Press `Tab` to lock the suggestion into the document.
 
+---
+
+## Demo video 
+
+
+https://github.com/user-attachments/assets/a157c586-129e-456d-883a-5ae077e337d4
+
+
+---
 ## Project Structure
 
 ```text
