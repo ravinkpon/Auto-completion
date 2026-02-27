@@ -1,0 +1,16 @@
+{
+  "name": "autocomplete",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend:install": "npm --prefix frontend install",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "app": "npm run frontend:install && npm run frontend:dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+    "devDependencies": {
+      "concurrently": "^9.2.1"
+    }
+}
