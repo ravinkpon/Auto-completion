@@ -11,5 +11,5 @@ dependencies = [
     "pydantic>=2.12.5",
     "python-dotenv>=1.2.1",
     "types-firebase-admin>=0.1.1",
-    "uvicorn>=0.41.0",
+    "uvicorn[standard]",
 ]

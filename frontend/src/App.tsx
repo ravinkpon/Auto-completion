@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import type { User } from 'firebase/auth';
 import { Auth } from './Auth';
 import { Editor } from './Editor';

@@ -1,5 +1,5 @@
 import { Extension } from '@tiptap/core';
-import { Plugin, PluginKey, Transaction, EditorState } from 'prosemirror-state';
+import { Plugin, PluginKey, Transaction, } from 'prosemirror-state';
 import { Decoration, DecorationSet } from 'prosemirror-view';
 import axios from 'axios';
 import { auth } from './firebase';
@@ -17,7 +17,7 @@ export const AutocompleteExtension = Extension.create({
                     init() {
                         return { suggestion: null, decorationSet: DecorationSet.empty };
                     },
-                    apply(tr: Transaction, prevState: any, oldState: EditorState, newState: EditorState) {
+                    apply(tr: Transaction, prevState: any) {
                         const meta = tr.getMeta(autocompleteKey);
                         if (meta) {
                             if (meta.type === 'SET_SUGGESTION') {

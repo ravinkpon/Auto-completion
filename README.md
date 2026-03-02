@@ -49,7 +49,6 @@ VITE_FIREBASE_STORAGE_BUCKET="your-storage-bucket"
 VITE_FIREBASE_MESSAGING_SENDER_ID="your-sender-id"
 VITE_FIREBASE_APP_ID="your-app-id"
 ```
-
 ---
 
 ## 3. Database Setup
@@ -101,6 +100,20 @@ npm run app
 5. Press `Tab` to lock the suggestion into the document.
 
 ---
+## 🐳 Docker
+
+Before running Docker, complete:
+
+1. [Firebase Setup](#1-firebase-setup)
+2. [Environment Variables (.env)](#2-environment-variables-env)
+
+Then start the application:
+
+```bash
+docker compose up --build
+```
+---
+
 
 ## Demo video 
 
